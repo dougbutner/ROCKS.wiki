@@ -9,7 +9,7 @@ Learn to play [DigDoug](digdoug.rocks), the NFT game on WAX, and interact direct
 # Story 
 You are Doug. 
 
-Doug lives in a beautiful forrest untouched by human hand.
+Doug lives in a beautiful forrest untouched by human hand outside of a small town in Oregon.
 
 Doug considers himself among the animals in the forrest for many years, living on a [permaculture](perma.rocks) forest, and, in the off season, cold food storage he had dug underground close to the big red cliff. 
 
@@ -17,7 +17,7 @@ While he was digging the storage, he noticed a small crystal. One of a bright ye
 
 
 [POV Doug]
-This crystal was in your pocket in the last first spring, you venture into a nearby town to buy a pickaxe to dig more crystals. There, on a busy street, your pickaxe catches the purse strap of a woman. 
+This crystal was in your pocket on the last frost of a new spring, you venture into a nearby town to buy a pickaxe to dig more crystals. There, on a busy street, your pickaxe catches the purse strap of a woman. 
 
 Whoosh. A quick spin and you are eye to eye with the most shining eyes you have ever seen. 
 
