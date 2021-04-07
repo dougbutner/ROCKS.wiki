@@ -69,3 +69,5 @@ As the sun came up, Axe on his shoulder, Douglas headed out towards the cliff, w
 # Gameplay
 
 There's one button to gather a rock
+
+There's another button to smash it
