@@ -66,7 +66,7 @@ As the sun came up, Axe on his shoulder, Douglas headed out towards the cliff, w
 
 # Gameplay
 
-There's one button to gather a rock
+There's one button to gather a [rock](https://wax.bloks.io/tokens/ROCKS-wax-digdougrocks)
 
 There's another button to smash it
 
