@@ -1,8 +1,6 @@
-
-
 Smashing! You made it to the ROCKS wiki!
 
-Learn to play [DigDoug](digdoug.rocks), the NFT game on WAX, and interact directly with the contracts
+Learn to play [DigDoug](https://digdoug.rocks), the NFT game on WAX, and interact directly with the contracts
 
 
 
@@ -71,3 +69,6 @@ As the sun came up, Axe on his shoulder, Douglas headed out towards the cliff, w
 There's one button to gather a rock
 
 There's another button to smash it
+
+Smashed rocks have small % chance to contain a crystal NFT
+
