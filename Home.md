@@ -53,10 +53,10 @@ Doug lay in bed, unable to sleep. Peeking outside, he saw the first light of day
 
 The morning birds started chirping loudly, as if to say "Yes, Yes!!!" 
 
-He looked at the pickaxe. It was so simple. If the axe could dig crystals, the axe could dig a cave. Any crystals he finds he could sell to furnish the cave into a house. There was plenty of sun on the cliff. He would plant more trees and expand the garden to feed a family. All with this one axe. 
+He looked at the pickaxe. It was so simple. If the axe could dig crystals, the axe could dig a cave. Any crystals he finds he could sell to furnish the cave into a house. There was plenty of sun on the cliff. He would plant more trees and expand the garden to feed a family. All with this one pickaxe. 
 
 
-As the sun came up, Axe on his shoulder, Douglas headed out towards the cliff, with one mantra in mind..
+As the Sun came up, Axe on his shoulder, a new man headed out towards the cliff with one mantra in mind..
 
 ## Dig Doug, Dig
 
